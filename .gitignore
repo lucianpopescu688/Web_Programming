@@ -5,3 +5,11 @@ build/
 *.class
 *.exe
 *.iml
+
+target/
+build/
+.idea/
+.vscode/
+*.class
+*.exe
+*.iml
